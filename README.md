@@ -1,16 +1,30 @@
-## Hi there 👋
+# Greetings, I'm FranciscoTurnerAH46
 
-<!--
-**FranciscoTurnerAH46/FranciscoTurnerAH46** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cloud engineer. Turning coffee into commits.
 
-Here are some ideas to get you started:
+I'm a cloud engineer. Keep it simple.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Fun fact
+
+- ⚡ My editor config is older than some of my repos.
+
+## A few things about me
+
+- 🔭 Currently building a browser extension
+- 💬 Ask me about type systems
+- 📍 Based in Lima
+- 🎯 Interested in testing and performance
+
+## Right now
+
+- 🔨 Building an open-source library
+- 📚 Learning C# and R
+
+## Toolbox
+
+- Swift
+- Java & Kotlin
+- JavaScript & React
+- Python & Django
+- TypeScript, React & Node.js
+- OCaml
